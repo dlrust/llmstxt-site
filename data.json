@@ -1056,5 +1056,21 @@
         "llms-txt-tokens": null,
         "llms-full-txt": "",
         "llms-full-txt-tokens": null
+    },
+    {
+        "product": "Oosterwal Consultancy",
+        "website": "https://oosterwal.com/",
+        "llms-txt": "https://oosterwal.com/llms.txt",
+        "llms-txt-tokens": null,
+        "llms-full-txt": "https://oosterwal.com/llms-full.txt",
+        "llms-full-txt-tokens": null
+    },
+    {
+        "product": "ISO Certificering",
+        "website": "https://isocertificering.org/",
+        "llms-txt": "https://isocertificering.org/llms.txt",
+        "llms-txt-tokens": null,
+        "llms-full-txt": "https://isocertificering.org/llms-full.txt",
+        "llms-full-txt-tokens": null
     }
 ]
