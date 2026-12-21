@@ -1056,5 +1056,13 @@
         "llms-txt-tokens": null,
         "llms-full-txt": "",
         "llms-full-txt-tokens": null
+    },
+    {
+        "product": "SolPulseData",
+        "website": "https://solpulsedata.duckdns.org/",
+        "llms-txt": "https://solpulsedata.duckdns.org/llms.txt",
+        "llms-txt-tokens": null,
+        "llms-full-txt": "",
+        "llms-full-txt-tokens": null
     }
 ]
